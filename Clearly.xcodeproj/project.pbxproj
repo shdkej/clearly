@@ -1,0 +1,800 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E914E3262ED5333A00F1BD43 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E914E3252ED5333A00F1BD43 /* WidgetKit.framework */; };
+		E914E3282ED5333A00F1BD43 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E914E3272ED5333A00F1BD43 /* SwiftUI.framework */; };
+		E914E3372ED5333C00F1BD43 /* ClearlyWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E914E3232ED5333A00F1BD43 /* ClearlyWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E914E33F2ED533A400F1BD43 /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E914E33E2ED533A400F1BD43 /* DataManager.swift */; };
+		E914E3402ED533A400F1BD43 /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E914E33E2ED533A400F1BD43 /* DataManager.swift */; };
+		E914E3422ED533B600F1BD43 /* ShortcutItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E914E3412ED533B600F1BD43 /* ShortcutItem.swift */; };
+		E914E3432ED533B600F1BD43 /* ShortcutItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E914E3412ED533B600F1BD43 /* ShortcutItem.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E914E3032ED532E200F1BD43 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E914E2ED2ED532DE00F1BD43 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E914E2F42ED532DE00F1BD43;
+			remoteInfo = Clearly;
+		};
+		E914E30D2ED532E200F1BD43 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E914E2ED2ED532DE00F1BD43 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E914E2F42ED532DE00F1BD43;
+			remoteInfo = Clearly;
+		};
+		E914E3352ED5333C00F1BD43 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E914E2ED2ED532DE00F1BD43 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E914E3222ED5333A00F1BD43;
+			remoteInfo = ClearlyWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E914E33C2ED5333C00F1BD43 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E914E3372ED5333C00F1BD43 /* ClearlyWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		E914E2F52ED532DE00F1BD43 /* Clearly.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Clearly.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E914E3022ED532E200F1BD43 /* ClearlyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ClearlyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E914E30C2ED532E200F1BD43 /* ClearlyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ClearlyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E914E3232ED5333A00F1BD43 /* ClearlyWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ClearlyWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E914E3252ED5333A00F1BD43 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		E914E3272ED5333A00F1BD43 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		E914E33E2ED533A400F1BD43 /* DataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataManager.swift; sourceTree = "<group>"; };
+		E914E3412ED533B600F1BD43 /* ShortcutItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutItem.swift; sourceTree = "<group>"; };
+		E914E34F2ED5361600F1BD43 /* ClearlyWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ClearlyWidgetExtension.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E914E3382ED5333C00F1BD43 /* Exceptions for "ClearlyWidget" folder in "ClearlyWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E914E3222ED5333A00F1BD43 /* ClearlyWidgetExtension */;
+		};
+		E914E3512ED5366C00F1BD43 /* Exceptions for "Clearly" folder in "Clearly" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E914E2F42ED532DE00F1BD43 /* Clearly */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		E914E2F72ED532DE00F1BD43 /* Clearly */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E914E3512ED5366C00F1BD43 /* Exceptions for "Clearly" folder in "Clearly" target */,
+			);
+			path = Clearly;
+			sourceTree = "<group>";
+		};
+		E914E3052ED532E200F1BD43 /* ClearlyTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ClearlyTests;
+			sourceTree = "<group>";
+		};
+		E914E30F2ED532E200F1BD43 /* ClearlyUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ClearlyUITests;
+			sourceTree = "<group>";
+		};
+		E914E3292ED5333A00F1BD43 /* ClearlyWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E914E3382ED5333C00F1BD43 /* Exceptions for "ClearlyWidget" folder in "ClearlyWidgetExtension" target */,
+			);
+			path = ClearlyWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E914E2F22ED532DE00F1BD43 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E914E2FF2ED532E200F1BD43 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E914E3092ED532E200F1BD43 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E914E3202ED5333A00F1BD43 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E914E3282ED5333A00F1BD43 /* SwiftUI.framework in Frameworks */,
+				E914E3262ED5333A00F1BD43 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E914E2EC2ED532DE00F1BD43 = {
+			isa = PBXGroup;
+			children = (
+				E914E34F2ED5361600F1BD43 /* ClearlyWidgetExtension.entitlements */,
+				E914E33D2ED5335000F1BD43 /* Shared */,
+				E914E2F72ED532DE00F1BD43 /* Clearly */,
+				E914E3052ED532E200F1BD43 /* ClearlyTests */,
+				E914E30F2ED532E200F1BD43 /* ClearlyUITests */,
+				E914E3292ED5333A00F1BD43 /* ClearlyWidget */,
+				E914E3242ED5333A00F1BD43 /* Frameworks */,
+				E914E2F62ED532DE00F1BD43 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E914E2F62ED532DE00F1BD43 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E914E2F52ED532DE00F1BD43 /* Clearly.app */,
+				E914E3022ED532E200F1BD43 /* ClearlyTests.xctest */,
+				E914E30C2ED532E200F1BD43 /* ClearlyUITests.xctest */,
+				E914E3232ED5333A00F1BD43 /* ClearlyWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E914E3242ED5333A00F1BD43 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E914E3252ED5333A00F1BD43 /* WidgetKit.framework */,
+				E914E3272ED5333A00F1BD43 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E914E33D2ED5335000F1BD43 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				E914E33E2ED533A400F1BD43 /* DataManager.swift */,
+				E914E3412ED533B600F1BD43 /* ShortcutItem.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E914E2F42ED532DE00F1BD43 /* Clearly */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E914E3162ED532E200F1BD43 /* Build configuration list for PBXNativeTarget "Clearly" */;
+			buildPhases = (
+				E914E2F12ED532DE00F1BD43 /* Sources */,
+				E914E2F22ED532DE00F1BD43 /* Frameworks */,
+				E914E2F32ED532DE00F1BD43 /* Resources */,
+				E914E33C2ED5333C00F1BD43 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E914E3362ED5333C00F1BD43 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E914E2F72ED532DE00F1BD43 /* Clearly */,
+			);
+			name = Clearly;
+			packageProductDependencies = (
+			);
+			productName = Clearly;
+			productReference = E914E2F52ED532DE00F1BD43 /* Clearly.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E914E3012ED532E200F1BD43 /* ClearlyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E914E3192ED532E200F1BD43 /* Build configuration list for PBXNativeTarget "ClearlyTests" */;
+			buildPhases = (
+				E914E2FE2ED532E200F1BD43 /* Sources */,
+				E914E2FF2ED532E200F1BD43 /* Frameworks */,
+				E914E3002ED532E200F1BD43 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E914E3042ED532E200F1BD43 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E914E3052ED532E200F1BD43 /* ClearlyTests */,
+			);
+			name = ClearlyTests;
+			packageProductDependencies = (
+			);
+			productName = ClearlyTests;
+			productReference = E914E3022ED532E200F1BD43 /* ClearlyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E914E30B2ED532E200F1BD43 /* ClearlyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E914E31C2ED532E200F1BD43 /* Build configuration list for PBXNativeTarget "ClearlyUITests" */;
+			buildPhases = (
+				E914E3082ED532E200F1BD43 /* Sources */,
+				E914E3092ED532E200F1BD43 /* Frameworks */,
+				E914E30A2ED532E200F1BD43 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E914E30E2ED532E200F1BD43 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E914E30F2ED532E200F1BD43 /* ClearlyUITests */,
+			);
+			name = ClearlyUITests;
+			packageProductDependencies = (
+			);
+			productName = ClearlyUITests;
+			productReference = E914E30C2ED532E200F1BD43 /* ClearlyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		E914E3222ED5333A00F1BD43 /* ClearlyWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E914E3392ED5333C00F1BD43 /* Build configuration list for PBXNativeTarget "ClearlyWidgetExtension" */;
+			buildPhases = (
+				E914E31F2ED5333A00F1BD43 /* Sources */,
+				E914E3202ED5333A00F1BD43 /* Frameworks */,
+				E914E3212ED5333A00F1BD43 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E914E3292ED5333A00F1BD43 /* ClearlyWidget */,
+			);
+			name = ClearlyWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = ClearlyWidgetExtension;
+			productReference = E914E3232ED5333A00F1BD43 /* ClearlyWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E914E2ED2ED532DE00F1BD43 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					E914E2F42ED532DE00F1BD43 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					E914E3012ED532E200F1BD43 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = E914E2F42ED532DE00F1BD43;
+					};
+					E914E30B2ED532E200F1BD43 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = E914E2F42ED532DE00F1BD43;
+					};
+					E914E3222ED5333A00F1BD43 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+				};
+			};
+			buildConfigurationList = E914E2F02ED532DE00F1BD43 /* Build configuration list for PBXProject "Clearly" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E914E2EC2ED532DE00F1BD43;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E914E2F62ED532DE00F1BD43 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E914E2F42ED532DE00F1BD43 /* Clearly */,
+				E914E3012ED532E200F1BD43 /* ClearlyTests */,
+				E914E30B2ED532E200F1BD43 /* ClearlyUITests */,
+				E914E3222ED5333A00F1BD43 /* ClearlyWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E914E2F32ED532DE00F1BD43 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E914E3002ED532E200F1BD43 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E914E30A2ED532E200F1BD43 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E914E3212ED5333A00F1BD43 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E914E2F12ED532DE00F1BD43 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E914E3432ED533B600F1BD43 /* ShortcutItem.swift in Sources */,
+				E914E33F2ED533A400F1BD43 /* DataManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E914E2FE2ED532E200F1BD43 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E914E3082ED532E200F1BD43 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E914E31F2ED5333A00F1BD43 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E914E3402ED533A400F1BD43 /* DataManager.swift in Sources */,
+				E914E3422ED533B600F1BD43 /* ShortcutItem.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E914E3042ED532E200F1BD43 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E914E2F42ED532DE00F1BD43 /* Clearly */;
+			targetProxy = E914E3032ED532E200F1BD43 /* PBXContainerItemProxy */;
+		};
+		E914E30E2ED532E200F1BD43 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E914E2F42ED532DE00F1BD43 /* Clearly */;
+			targetProxy = E914E30D2ED532E200F1BD43 /* PBXContainerItemProxy */;
+		};
+		E914E3362ED5333C00F1BD43 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E914E3222ED5333A00F1BD43 /* ClearlyWidgetExtension */;
+			targetProxy = E914E3352ED5333C00F1BD43 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E914E3142ED532E200F1BD43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E914E3152ED532E200F1BD43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E914E3172ED532E200F1BD43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Clearly/Clearly.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 242PTGP9CT;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Clearly/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = samnoh.Clearly;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E914E3182ED532E200F1BD43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Clearly/Clearly.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 242PTGP9CT;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Clearly/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = samnoh.Clearly;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E914E31A2ED532E200F1BD43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = samnoh.ClearlyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Clearly.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Clearly";
+			};
+			name = Debug;
+		};
+		E914E31B2ED532E200F1BD43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = samnoh.ClearlyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Clearly.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Clearly";
+			};
+			name = Release;
+		};
+		E914E31D2ED532E200F1BD43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = samnoh.ClearlyUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Clearly;
+			};
+			name = Debug;
+		};
+		E914E31E2ED532E200F1BD43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = samnoh.ClearlyUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Clearly;
+			};
+			name = Release;
+		};
+		E914E33A2ED5333C00F1BD43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ClearlyWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 242PTGP9CT;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClearlyWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ClearlyWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = samnoh.Clearly.ClearlyWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E914E33B2ED5333C00F1BD43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ClearlyWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 242PTGP9CT;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClearlyWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ClearlyWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = samnoh.Clearly.ClearlyWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E914E2F02ED532DE00F1BD43 /* Build configuration list for PBXProject "Clearly" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E914E3142ED532E200F1BD43 /* Debug */,
+				E914E3152ED532E200F1BD43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E914E3162ED532E200F1BD43 /* Build configuration list for PBXNativeTarget "Clearly" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E914E3172ED532E200F1BD43 /* Debug */,
+				E914E3182ED532E200F1BD43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E914E3192ED532E200F1BD43 /* Build configuration list for PBXNativeTarget "ClearlyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E914E31A2ED532E200F1BD43 /* Debug */,
+				E914E31B2ED532E200F1BD43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E914E31C2ED532E200F1BD43 /* Build configuration list for PBXNativeTarget "ClearlyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E914E31D2ED532E200F1BD43 /* Debug */,
+				E914E31E2ED532E200F1BD43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E914E3392ED5333C00F1BD43 /* Build configuration list for PBXNativeTarget "ClearlyWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E914E33A2ED5333C00F1BD43 /* Debug */,
+				E914E33B2ED5333C00F1BD43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E914E2ED2ED532DE00F1BD43 /* Project object */;
+}
