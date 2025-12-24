@@ -5,6 +5,7 @@ struct ClearlyApp: App {
     @State private var meditationTarget: URL?
     @State private var meditationDelay: Double = 0
     @State private var isMeditating = false
+    @AppStorage("appColorScheme", store: UserDefaults(suiteName: DataManager.shared.appGroupId)) private var appColorScheme: String = "system"
     
     var body: some Scene {
         WindowGroup {
@@ -18,6 +19,7 @@ struct ClearlyApp: App {
             .onOpenURL { url in
                 handleURL(url)
             }
+            .preferredColorScheme(resolvedColorScheme)
         }
     }
     
@@ -38,6 +40,14 @@ struct ClearlyApp: App {
             meditationTarget = targetURL
             meditationDelay = delay
             isMeditating = true
+        }
+    }
+    
+    private var resolvedColorScheme: ColorScheme? {
+        switch appColorScheme {
+        case "light": return .light
+        case "dark": return .dark
+        default: return nil
         }
     }
 }

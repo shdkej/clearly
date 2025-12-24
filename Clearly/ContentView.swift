@@ -4,15 +4,13 @@ struct ContentView: View {
     @ObservedObject var dataManager = DataManager.shared
     @State private var showingAddSheet = false
     @State private var editingItem: ShortcutItem?
+    @Environment(\.colorScheme) private var colorScheme
     
     var body: some View {
         NavigationView {
             ZStack {
                 LinearGradient(
-                    colors: [
-                        Color(red: 16/255, green: 18/255, blue: 34/255),
-                        Color(red: 9/255, green: 7/255, blue: 14/255)
-                    ],
+                    colors: backgroundGradient,
                     startPoint: .topLeading,
                     endPoint: .bottomTrailing
                 )
@@ -30,10 +28,10 @@ struct ContentView: View {
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text(item.title)
                                         .font(.headline)
-                                        .foregroundColor(.white)
+                                        .foregroundColor(primaryText)
                                     Text(item.urlString)
                                         .font(.caption)
-                                        .foregroundColor(.white.opacity(0.65))
+                                        .foregroundColor(secondaryText)
                                 }
                                 
                                 Spacer()
@@ -43,21 +41,21 @@ struct ContentView: View {
                                         .font(.caption2)
                                         .padding(.horizontal, 8)
                                         .padding(.vertical, 4)
-                                        .background(Color.white.opacity(0.08))
+                                        .background(badgeBackground)
                                         .cornerRadius(8)
-                                        .foregroundColor(.white.opacity(0.85))
+                                        .foregroundColor(primaryText.opacity(0.85))
                                 }
                             }
                             .contentShape(Rectangle())
                             .onTapGesture {
                                 editingItem = item
                             }
-                            .listRowBackground(Color.white.opacity(0.02))
+                            .listRowBackground(rowBackground)
                         }
                         .onDelete(perform: delete)
                     } header: {
                         Text("바로가기")
-                            .foregroundColor(.white.opacity(0.7))
+                            .foregroundColor(secondaryText)
                     }
                 }
                 .scrollContentBackground(.hidden)
@@ -68,7 +66,7 @@ struct ContentView: View {
                 ToolbarItem(placement: .navigationBarLeading) {
                     NavigationLink(destination: WidgetSettingsView()) {
                         Image(systemName: "gearshape.fill")
-                            .foregroundColor(.white.opacity(0.9))
+                            .foregroundColor(primaryText.opacity(0.9))
                     }
                 }
                 ToolbarItem(placement: .navigationBarTrailing) {
@@ -76,7 +74,7 @@ struct ContentView: View {
                         showingAddSheet = true
                     }) {
                         Image(systemName: "plus.circle.fill")
-                            .foregroundColor(.white.opacity(0.9))
+                            .foregroundColor(primaryText.opacity(0.9))
                     }
                 }
             }
@@ -87,10 +85,39 @@ struct ContentView: View {
                 EditShortcutView(itemToEdit: item)
             }
         }
-        .preferredColorScheme(.dark)
     }
     
     func delete(at offsets: IndexSet) {
         dataManager.deleteShortcut(at: offsets)
+    }
+    
+    private var backgroundGradient: [Color] {
+        if colorScheme == .dark {
+            return [
+                Color(red: 16/255, green: 18/255, blue: 34/255),
+                Color(red: 9/255, green: 7/255, blue: 14/255)
+            ]
+        } else {
+            return [
+                Color(red: 240/255, green: 238/255, blue: 233/255),
+                Color(red: 232/255, green: 230/255, blue: 224/255)
+            ]
+        }
+    }
+    
+    private var primaryText: Color {
+        colorScheme == .dark ? .white : Color(red: 46/255, green: 44/255, blue: 38/255)
+    }
+    
+    private var secondaryText: Color {
+        primaryText.opacity(0.65)
+    }
+    
+    private var badgeBackground: Color {
+        colorScheme == .dark ? primaryText.opacity(0.08) : Color(red: 226/255, green: 222/255, blue: 214/255)
+    }
+    
+    private var rowBackground: Color {
+        colorScheme == .dark ? primaryText.opacity(0.02) : Color(red: 235/255, green: 232/255, blue: 226/255)
     }
 }

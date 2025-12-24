@@ -46,6 +46,8 @@ struct SimpleEntry: TimelineEntry {
 struct ClearlyWidgetEntryView : View {
     var entry: Provider.Entry
     @Environment(\.widgetFamily) var family
+    @Environment(\.colorScheme) var colorScheme
+    @AppStorage("appColorScheme", store: UserDefaults(suiteName: "group.com.samnoh.clearly")) private var appColorScheme: String = "system"
 
     var body: some View {
         GeometryReader { geometry in
@@ -53,10 +55,10 @@ struct ClearlyWidgetEntryView : View {
                 VStack {
                     Image(systemName: "plus.circle")
                         .font(.largeTitle)
-                        .foregroundColor(.secondary)
+                        .foregroundColor(primaryText.opacity(0.6))
                     Text("Add Shortcuts")
                         .font(.caption)
-                        .foregroundColor(.secondary)
+                        .foregroundColor(primaryText.opacity(0.6))
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
             } else {
@@ -66,14 +68,14 @@ struct ClearlyWidgetEntryView : View {
                             Link(destination: destination) {
                                 Text(item.title)
                                     .font(widgetFont)
-                                    .foregroundColor(.white)
+                                    .foregroundColor(primaryText)
                                     .frame(maxWidth: .infinity, alignment: widgetAlignment)
                                     .lineLimit(1)
                             }
                         } else {
                             Text(item.title)
                                 .font(widgetFont)
-                                .foregroundColor(.white.opacity(0.6))
+                                .foregroundColor(primaryText.opacity(0.6))
                                 .frame(maxWidth: .infinity, alignment: widgetAlignment)
                                 .lineLimit(1)
                                 .accessibilityLabel(Text("\(item.title), invalid URL"))
@@ -84,7 +86,7 @@ struct ClearlyWidgetEntryView : View {
                 .padding(.vertical, verticalPadding)
             }
         }
-        .widgetBackground(Color("WidgetBackground"))
+        .widgetBackground(widgetBackground)
     }
     
     var baseFontSize: CGFloat {
@@ -167,6 +169,24 @@ struct ClearlyWidgetEntryView : View {
         default: return 12
         }
     }
+    
+    private var effectiveColorScheme: ColorScheme {
+        switch appColorScheme {
+        case "light": return .light
+        case "dark": return .dark
+        default: return colorScheme
+        }
+    }
+    
+    private var primaryText: Color {
+        effectiveColorScheme == .dark ? .white : Color(red: 46/255, green: 44/255, blue: 38/255)
+    }
+    
+    private var widgetBackground: some View {
+        let darkColor = Color(red: 0.094, green: 0.094, blue: 0.094)
+        let lightColor = Color(red: 0.941, green: 0.933, blue: 0.914)
+        return (effectiveColorScheme == .dark ? darkColor : lightColor)
+    }
 }
 
 @main
@@ -194,4 +214,3 @@ extension View {
         }
     }
 }
-

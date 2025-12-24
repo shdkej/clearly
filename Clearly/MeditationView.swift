@@ -5,6 +5,7 @@ struct MeditationView: View {
     let delay: Double
     @Binding var isPresented: Bool
     
+    @Environment(\.colorScheme) private var colorScheme
     @State private var progress: CGFloat = 0.0
     @State private var scale: CGFloat = 0.8
     @State private var opacity: Double = 0.5
@@ -12,40 +13,29 @@ struct MeditationView: View {
     
     var body: some View {
         ZStack {
-            LinearGradient(
-                colors: [
-                    Color(red: 19/255, green: 22/255, blue: 40/255),
-                    Color(red: 11/255, green: 7/255, blue: 19/255)
-                ],
-                startPoint: .topLeading,
-                endPoint: .bottomTrailing
-            )
-            .ignoresSafeArea()
+            LinearGradient(colors: backgroundGradient, startPoint: .topLeading, endPoint: .bottomTrailing)
+                .ignoresSafeArea()
             
-            AngularGradient(
-                gradient: Gradient(colors: [.purple.opacity(0.35), .blue.opacity(0.2), .clear]),
-                center: .center,
-                angle: .degrees(240)
-            )
-            .blur(radius: 90)
-            .ignoresSafeArea()
+            AngularGradient(gradient: Gradient(colors: angularOverlay), center: .center, angle: .degrees(240))
+                .blur(radius: 90)
+                .ignoresSafeArea()
             
             VStack(spacing: 28) {
                 VStack(spacing: 8) {
                     Text("하루의 호흡")
                         .font(.system(.largeTitle, design: .serif, weight: .semibold))
                         .kerning(1)
-                        .foregroundColor(.white)
+                        .foregroundColor(textColor)
                     Text(statusText)
                         .font(.footnote)
-                        .foregroundColor(.white.opacity(0.72))
+                        .foregroundColor(textColor.opacity(0.72))
                 }
                 
                 ZStack {
                     Circle()
                         .fill(
                             RadialGradient(
-                                gradient: Gradient(colors: [.cyan.opacity(0.25), .clear]),
+                                gradient: Gradient(colors: [accentColor.opacity(0.25), .clear]),
                                 center: .center,
                                 startRadius: 10,
                                 endRadius: 120
@@ -57,13 +47,13 @@ struct MeditationView: View {
                     Circle()
                         .fill(
                             AngularGradient(
-                                gradient: Gradient(colors: [.cyan.opacity(0.7), .purple.opacity(0.6), .cyan.opacity(0.7)]),
+                                gradient: Gradient(colors: [accentColor.opacity(0.8), accentSecondary.opacity(0.7), accentColor.opacity(0.8)]),
                                 center: .center
                             )
                         )
                         .overlay(
                             Circle()
-                                .fill(Color.white.opacity(0.12))
+                                .fill(textColor.opacity(0.12))
                                 .blur(radius: 18)
                         )
                         .frame(width: 160, height: 160)
@@ -72,22 +62,22 @@ struct MeditationView: View {
                     
                     Text(breathCue)
                         .font(.system(.title3, design: .rounded, weight: .medium))
-                        .foregroundColor(.white.opacity(0.9))
+                        .foregroundColor(textColor.opacity(0.9))
                         .padding(.horizontal, 20)
                         .padding(.vertical, 10)
-                        .shadow(color: Color.cyan.opacity(0.3), radius: 20, x: 0, y: 10)
+                        .shadow(color: accentColor.opacity(0.3), radius: 20, x: 0, y: 10)
                 }
                 
                 VStack(spacing: 12) {
                     ProgressView(value: progress, total: 1.0)
-                        .progressViewStyle(LinearProgressViewStyle(tint: .cyan))
+                        .progressViewStyle(LinearProgressViewStyle(tint: accentColor))
                         .frame(maxWidth: .infinity)
                         .padding(.horizontal)
-                        .tint(.cyan)
+                        .tint(accentColor)
                     
                     Text(timeHint)
                         .font(.caption)
-                        .foregroundColor(.white.opacity(0.6))
+                        .foregroundColor(textColor.opacity(0.6))
                 }
             }
             .padding(.horizontal, 24)
@@ -161,5 +151,39 @@ struct MeditationView: View {
         } else {
             return "이동 중"
         }
+    }
+    
+    private var backgroundGradient: [Color] {
+        if colorScheme == .dark {
+            return [
+                Color(red: 19/255, green: 22/255, blue: 40/255),
+                Color(red: 11/255, green: 7/255, blue: 19/255)
+            ]
+        } else {
+            return [
+                Color(red: 240/255, green: 238/255, blue: 233/255),
+                Color(red: 232/255, green: 230/255, blue: 224/255)
+            ]
+        }
+    }
+    
+    private var angularOverlay: [Color] {
+        if colorScheme == .dark {
+            return [.purple.opacity(0.35), .blue.opacity(0.2), .clear]
+        } else {
+            return [accentColor.opacity(0.25), accentSecondary.opacity(0.2), .clear]
+        }
+    }
+    
+    private var textColor: Color {
+        colorScheme == .dark ? .white : Color(red: 46/255, green: 44/255, blue: 38/255)
+    }
+    
+    private var accentColor: Color {
+        colorScheme == .dark ? Color.cyan : Color(red: 100/255, green: 170/255, blue: 190/255)
+    }
+    
+    private var accentSecondary: Color {
+        colorScheme == .dark ? Color.purple : Color(red: 215/255, green: 180/255, blue: 135/255)
     }
 }
