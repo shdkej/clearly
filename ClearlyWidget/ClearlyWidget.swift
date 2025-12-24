@@ -60,31 +60,69 @@ struct ClearlyWidgetEntryView : View {
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
             } else {
-                let columns = [GridItem(.adaptive(minimum: 50, maximum: 100))]
-                
-                LazyVGrid(columns: columns, spacing: 8) {
+                VStack(spacing: itemSpacing) {
                     ForEach(entry.shortcuts.prefix(maxItems)) { item in
                         if let destination = makeDeepLink(for: item) {
                             Link(destination: destination) {
-                                ShortcutCell(item: item)
+                                Text(item.title)
+                                    .font(widgetFont)
+                                    .foregroundColor(.white)
+                                    .frame(maxWidth: .infinity, alignment: widgetAlignment)
+                                    .lineLimit(1)
                             }
                         } else {
-                            // URL 생성 실패 시 안전한 대체 UI (탭 비활성화)
-                            ShortcutCell(item: item)
-                                .opacity(0.6)
-                                .overlay(
-                                    Image(systemName: "exclamationmark.triangle.fill")
-                                        .foregroundColor(.yellow)
-                                        .offset(x: 18, y: -18)
-                                )
+                            Text(item.title)
+                                .font(widgetFont)
+                                .foregroundColor(.white.opacity(0.6))
+                                .frame(maxWidth: .infinity, alignment: widgetAlignment)
+                                .lineLimit(1)
                                 .accessibilityLabel(Text("\(item.title), invalid URL"))
                         }
                     }
                 }
-                .padding()
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: widgetAlignment)
+                .padding(.vertical, verticalPadding)
             }
         }
         .widgetBackground(Color("WidgetBackground"))
+    }
+    
+    var baseFontSize: CGFloat {
+        switch family {
+        case .systemSmall: return 20
+        case .systemMedium: return 24
+        case .systemLarge: return 28
+        default: return 20
+        }
+    }
+    
+    var fontSize: CGFloat {
+        DataManager.shared.loadFontSettings()
+        return baseFontSize * CGFloat(DataManager.shared.widgetFontSizeMultiplier)
+    }
+    
+    var widgetFont: Font {
+        DataManager.shared.loadFontSettings()
+        let weight = DataManager.shared.widgetFontWeight
+        let design = DataManager.shared.widgetFontDesign
+        
+        // 커스텀 폰트가 설정되어 있으면 사용, 없으면 시스템 폰트 사용
+        if let fontName = DataManager.shared.widgetFontName, !fontName.isEmpty {
+            // 커스텀 폰트는 weight를 적용할 수 없으므로 폰트 이름만 사용
+            return Font.custom(fontName, size: fontSize)
+        } else {
+            // 시스템 폰트는 weight와 design을 적용 가능
+            return Font.system(size: fontSize, weight: weight, design: design)
+        }
+    }
+    
+    var widgetAlignment: Alignment {
+        DataManager.shared.loadFontSettings()
+        switch DataManager.shared.widgetAlignmentString {
+        case "leading": return .leading
+        case "trailing": return .trailing
+        default: return .center
+        }
     }
     
     // URLComponents를 사용해 안전하게 딥링크 생성
@@ -100,34 +138,34 @@ struct ClearlyWidgetEntryView : View {
     
     var maxItems: Int {
         switch family {
-        case .systemSmall: return 4
-        case .systemMedium: return 8
-        case .systemLarge: return 16
-        default: return 4
+        case .systemSmall: return 6
+        case .systemMedium: return 10
+        case .systemLarge: return 15
+        default: return 6
         }
     }
-}
-
-private struct ShortcutCell: View {
-    let item: ShortcutItem
     
-    var body: some View {
-        VStack {
-            Circle()
-                .fill(item.color)
-                .frame(width: 40, height: 40)
-                .overlay(
-                    Text(String(item.title.prefix(1)))
-                        .foregroundColor(.white)
-                        .font(.headline)
-                )
-            
-            Text(item.title)
-                .font(.caption)
-                .lineLimit(1)
-                .foregroundColor(.primary)
+    var itemSpacing: CGFloat {
+        DataManager.shared.loadFontSettings()
+        let baseSpacing: CGFloat
+        switch family {
+        case .systemSmall: baseSpacing = 8
+        case .systemMedium: baseSpacing = 10
+        case .systemLarge: baseSpacing = 12
+        default: baseSpacing = 8
         }
-        .frame(maxWidth: .infinity)
+        // 사용자가 설정한 줄 간격이 있으면 적용, 없으면 기본값 사용
+        let customSpacing = DataManager.shared.widgetLineSpacing
+        return customSpacing > 0 ? CGFloat(customSpacing) : baseSpacing
+    }
+    
+    var verticalPadding: CGFloat {
+        switch family {
+        case .systemSmall: return 12
+        case .systemMedium: return 16
+        case .systemLarge: return 20
+        default: return 12
+        }
     }
 }
 
@@ -156,3 +194,4 @@ extension View {
         }
     }
 }
+

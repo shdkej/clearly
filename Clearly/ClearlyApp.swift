@@ -35,13 +35,9 @@ struct ClearlyApp: App {
             let delayString = queryItems.first(where: { $0.name == "delay" })?.value ?? "0"
             let delay = Double(delayString) ?? 0
             
-            if delay > 0 {
-                meditationTarget = targetURL
-                meditationDelay = delay
-                isMeditating = true
-            } else {
-                UIApplication.shared.open(targetURL)
-            }
+            meditationTarget = targetURL
+            meditationDelay = delay
+            isMeditating = true
         }
     }
 }
