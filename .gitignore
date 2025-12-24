@@ -1,0 +1,25 @@
+.DS_Store
+Thumbs.db
+*.swp
+
+# Xcode user data
+*.xcuserstate
+*.xcuserdatad/
+*.xcworkspace/xcuserdata/
+
+# Build products
+build/
+DerivedData/
+*.xcarchive
+*.dSYM
+*.ipa
+*.app
+
+# Swift Package Manager
+.swiftpm/
+
+# CocoaPods (keep if you don't commit Pods)
+Pods/
+
+# Environment / secrets
+.env
