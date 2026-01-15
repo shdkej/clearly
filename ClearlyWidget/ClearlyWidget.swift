@@ -47,7 +47,7 @@ struct ClearlyWidgetEntryView : View {
     var entry: Provider.Entry
     @Environment(\.widgetFamily) var family
     @Environment(\.colorScheme) var colorScheme
-    @AppStorage("appColorScheme", store: UserDefaults(suiteName: "group.com.samnoh.clearly")) private var appColorScheme: String = "system"
+    @AppStorage("appColorScheme", store: UserDefaults(suiteName: DataManager.shared.appGroupId)) private var appColorScheme: String = "system"
 
     var body: some View {
         GeometryReader { geometry in
