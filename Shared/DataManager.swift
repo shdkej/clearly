@@ -7,7 +7,7 @@ class DataManager: ObservableObject {
     static let shared = DataManager()
     
     // REPLACE WITH YOUR APP GROUP ID
-    let appGroupId = "group.com.samnoh.clearly"
+    let appGroupId = "group.com.samsamuel.clearly"
     let storageKey = "savedShortcuts"
     let fontSettingsKey = "widgetFontSettings"
     

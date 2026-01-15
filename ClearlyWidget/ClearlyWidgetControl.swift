@@ -12,7 +12,7 @@ import WidgetKit
 struct ClearlyWidgetControl: ControlWidget {
     var body: some ControlWidgetConfiguration {
         StaticControlConfiguration(
-            kind: "samnoh.Clearly.ClearlyWidget",
+            kind: "samsamuel.Clearly.ClearlyWidget",
             provider: Provider()
         ) { value in
             ControlWidgetToggle(
