@@ -1,7 +1,7 @@
 {
   "images" : [
     {
-      "filename" : "clearly.png",
+      "filename" : "clearly-logo.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -13,7 +13,7 @@
           "value" : "dark"
         }
       ],
-      "filename" : "clearly-dark-icon.png",
+      "filename" : "clearly-logo-dark.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
